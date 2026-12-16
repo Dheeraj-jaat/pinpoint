@@ -21,3 +21,7 @@ Open the public `https://` address on the phone. A phone's `localhost` means the
 ## Checks
 
 Run `npm test`, `npm run typecheck`, and `npm run lint`. On the live domain, record and save a short clip, wait for its transcript and title, reload the recording link, then try a question whose answer appears in the recording.
+
+## Maintainer
+
+Hosted and maintained at [Dheeraj-jaat/pinpoint](https://github.com/Dheeraj-jaat/pinpoint).
